@@ -1,38 +1,38 @@
 time_class,country,n_games,mean_delta,p_raw,n_tests_this_run,bonferroni_alpha,significant_after_correction
-blitz,Brazil,43,-0.1252,0.0384,16,0.00313,False
-blitz,Mexico,32,0.1538,0.0833,16,0.00313,False
-blitz,Türkiye,44,-0.0849,0.151,16,0.00313,False
-blitz,United Kingdom,56,0.0735,0.3327,16,0.00313,False
-blitz,France,77,0.0657,0.3402,16,0.00313,False
-blitz,Italy,27,0.0978,0.3405,16,0.00313,False
-blitz,India,140,-0.0177,0.3487,16,0.00313,False
-blitz,Spain,30,-0.0598,0.3787,16,0.00313,False
-blitz,Egypt,25,-0.0589,0.4334,16,0.00313,False
-blitz,Philippines,46,-0.0342,0.4548,16,0.00313,False
-blitz,Indonesia,66,0.0485,0.5777,16,0.00313,False
-blitz,United States,230,0.0034,0.6333,16,0.00313,False
-blitz,Canada,35,-0.0141,0.6915,16,0.00313,False
-blitz,Australia,20,-0.0079,0.8118,16,0.00313,False
-blitz,Germany,38,-0.0005,0.8197,16,0.00313,False
-blitz,Russian Federation,25,0.0372,0.8307,16,0.00313,False
+blitz,Brazil,45,-0.1299,0.0277,16,0.00313,False
+blitz,Mexico,32,0.1538,0.0808,16,0.00313,False
+blitz,Türkiye,44,-0.0849,0.1556,16,0.00313,False
+blitz,India,141,-0.021,0.3182,16,0.00313,False
+blitz,United Kingdom,56,0.0735,0.323,16,0.00313,False
+blitz,France,77,0.0657,0.3291,16,0.00313,False
+blitz,Italy,27,0.0978,0.3338,16,0.00313,False
+blitz,Spain,30,-0.0598,0.3858,16,0.00313,False
+blitz,Egypt,25,-0.0589,0.4404,16,0.00313,False
+blitz,Philippines,47,-0.0237,0.5603,16,0.00313,False
+blitz,Indonesia,66,0.0485,0.564,16,0.00313,False
+blitz,United States,233,0.0012,0.6044,16,0.00313,False
+blitz,Canada,35,-0.0141,0.7025,16,0.00313,False
+blitz,Australia,20,-0.0079,0.8204,16,0.00313,False
+blitz,Germany,38,-0.0005,0.8315,16,0.00313,False
+blitz,Russian Federation,26,0.0186,0.9746,16,0.00313,False
 rapid,Netherlands,20,0.2015,0.0576,21,0.00238,False
-rapid,Indonesia,59,-0.0877,0.0889,21,0.00238,False
+rapid,Indonesia,59,-0.0877,0.089,21,0.00238,False
 rapid,Mexico,20,0.1841,0.102,21,0.00238,False
-rapid,Argentina,24,0.1589,0.115,21,0.00238,False
-rapid,Russian Federation,21,0.1162,0.309,21,0.00238,False
-rapid,Spain,25,-0.0614,0.4224,21,0.00238,False
-rapid,Ukraine,22,-0.0669,0.4335,21,0.00238,False
-rapid,France,71,-0.0196,0.5376,21,0.00238,False
-rapid,India,205,0.0319,0.5394,21,0.00238,False
-rapid,Italy,45,-0.0232,0.5649,21,0.00238,False
-rapid,"Iran, Islamic Republic of",18,-0.0508,0.5709,21,0.00238,False
-rapid,Viet Nam,26,0.0583,0.6135,21,0.00238,False
-rapid,Philippines,28,-0.0172,0.7298,21,0.00238,False
-rapid,Egypt,30,-0.016,0.7305,21,0.00238,False
-rapid,Türkiye,21,-0.0208,0.7436,21,0.00238,False
-rapid,Canada,19,0.0432,0.7879,21,0.00238,False
-rapid,United Kingdom,44,0.0269,0.8474,21,0.00238,False
-rapid,Poland,20,0.0271,0.8946,21,0.00238,False
-rapid,Germany,32,0.0185,0.9508,21,0.00238,False
-rapid,United States,166,0.0115,0.953,21,0.00238,False
-rapid,Brazil,39,0.0149,0.9846,21,0.00238,False
+rapid,Argentina,24,0.1589,0.1149,21,0.00238,False
+rapid,Russian Federation,21,0.1162,0.3089,21,0.00238,False
+rapid,Spain,25,-0.0614,0.4226,21,0.00238,False
+rapid,Ukraine,22,-0.0669,0.4336,21,0.00238,False
+rapid,France,71,-0.0196,0.538,21,0.00238,False
+rapid,India,205,0.0319,0.5388,21,0.00238,False
+rapid,Italy,45,-0.0232,0.5653,21,0.00238,False
+rapid,"Iran, Islamic Republic of",18,-0.0508,0.5711,21,0.00238,False
+rapid,Viet Nam,26,0.0583,0.6132,21,0.00238,False
+rapid,Philippines,28,-0.0172,0.73,21,0.00238,False
+rapid,Egypt,30,-0.016,0.7308,21,0.00238,False
+rapid,Türkiye,21,-0.0208,0.7438,21,0.00238,False
+rapid,Canada,19,0.0432,0.7877,21,0.00238,False
+rapid,Poland,20,0.0271,0.8943,21,0.00238,False
+rapid,Germany,32,0.0185,0.9505,21,0.00238,False
+rapid,United States,166,0.0115,0.9538,21,0.00238,False
+rapid,United Kingdom,45,0.0154,0.978,21,0.00238,False
+rapid,Brazil,39,0.0149,0.9843,21,0.00238,False
