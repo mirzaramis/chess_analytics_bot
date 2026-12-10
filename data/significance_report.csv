@@ -1,23 +1,23 @@
 time_class,country,n_games,mean_delta,p_raw,n_tests_this_run,bonferroni_alpha,significant_after_correction
-blitz,Brazil,45,-0.1299,0.0292,19,0.00263,False
-blitz,Mexico,33,0.1485,0.0806,19,0.00263,False
-blitz,Türkiye,45,-0.0934,0.1233,19,0.00263,False
-blitz,Switzerland,16,0.1371,0.2522,19,0.00263,False
-blitz,France,80,0.0693,0.2736,19,0.00263,False
-blitz,India,146,-0.0236,0.2941,19,0.00263,False
-blitz,Italy,27,0.0978,0.3259,19,0.00263,False
-blitz,Egypt,26,-0.0751,0.3445,19,0.00263,False
-blitz,United Kingdom,57,0.0638,0.3949,19,0.00263,False
-blitz,Colombia,15,-0.0889,0.4188,19,0.00263,False
-blitz,Philippines,48,-0.0331,0.4781,19,0.00263,False
-blitz,Indonesia,69,0.053,0.4859,19,0.00263,False
-blitz,Spain,31,-0.0431,0.5022,19,0.00263,False
-blitz,Poland,15,-0.0654,0.5123,19,0.00263,False
-blitz,Russian Federation,26,0.0533,0.6741,19,0.00263,False
-blitz,Canada,35,-0.0141,0.7159,19,0.00263,False
-blitz,United States,237,0.0049,0.7342,19,0.00263,False
-blitz,Germany,38,-0.0005,0.8459,19,0.00263,False
-blitz,Australia,21,0.0159,0.9874,19,0.00263,False
+blitz,Brazil,45,-0.1299,0.029,19,0.00263,False
+blitz,Mexico,33,0.1485,0.0812,19,0.00263,False
+blitz,Türkiye,45,-0.0934,0.1223,19,0.00263,False
+blitz,Switzerland,16,0.1371,0.2532,19,0.00263,False
+blitz,France,80,0.0693,0.276,19,0.00263,False
+blitz,Italy,27,0.0978,0.3275,19,0.00263,False
+blitz,India,147,-0.0204,0.3311,19,0.00263,False
+blitz,Egypt,26,-0.0751,0.3431,19,0.00263,False
+blitz,United Kingdom,57,0.0638,0.3976,19,0.00263,False
+blitz,Colombia,15,-0.0889,0.4175,19,0.00263,False
+blitz,Philippines,48,-0.0331,0.4755,19,0.00263,False
+blitz,Indonesia,69,0.053,0.489,19,0.00263,False
+blitz,Spain,31,-0.0431,0.5002,19,0.00263,False
+blitz,Poland,15,-0.0654,0.5108,19,0.00263,False
+blitz,United States,238,0.0029,0.6739,19,0.00263,False
+blitz,Russian Federation,26,0.0533,0.6763,19,0.00263,False
+blitz,Canada,35,-0.0141,0.7133,19,0.00263,False
+blitz,Germany,38,-0.0005,0.843,19,0.00263,False
+blitz,Australia,21,0.0159,0.9895,19,0.00263,False
 rapid,Netherlands,20,0.2015,0.0592,21,0.00238,False
 rapid,Mexico,20,0.1841,0.1045,21,0.00238,False
 rapid,Indonesia,60,-0.0788,0.1125,21,0.00238,False
