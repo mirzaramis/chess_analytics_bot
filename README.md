@@ -19,7 +19,7 @@ Built by Mirza Ramis Baig.
 The API: https://api.chess.com/pub/player/{username}/games/archives returns a list of monthly archive URLs, each returning full PGNs with clock times for clocked games.
 
 <!-- STATS:START -->
-### Last updated: 2026-12-12 22:26 UTC
+### Last updated: 2026-12-13 21:53 UTC
 
 **Dataset:** 2901 rated games, 2023-02-16 to 2026-12-12
 
