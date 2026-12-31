@@ -1,42 +1,42 @@
 time_class,country,n_games,mean_delta,p_raw,n_tests_this_run,bonferroni_alpha,significant_after_correction
-blitz,Mexico,34,0.1579,0.0553,20,0.0025,False
-blitz,Brazil,50,-0.107,0.0576,20,0.0025,False
-blitz,Türkiye,55,-0.0693,0.1868,20,0.0025,False
-blitz,Egypt,27,-0.0895,0.2659,20,0.0025,False
-blitz,Switzerland,18,0.1254,0.2698,20,0.0025,False
-blitz,United Kingdom,63,0.0713,0.2958,20,0.0025,False
-blitz,Italy,27,0.0978,0.3206,20,0.0025,False
-blitz,Morocco,15,0.1284,0.3408,20,0.0025,False
-blitz,France,83,0.0495,0.4646,20,0.0025,False
-blitz,Spain,31,-0.0431,0.51,20,0.0025,False
-blitz,United States,245,-0.0032,0.5471,20,0.0025,False
-blitz,Indonesia,74,0.0433,0.5767,20,0.0025,False
-blitz,Colombia,16,-0.0529,0.5932,20,0.0025,False
-blitz,Philippines,49,-0.0221,0.5938,20,0.0025,False
-blitz,Canada,38,-0.0245,0.6134,20,0.0025,False
-blitz,India,164,-0.0034,0.6246,20,0.0025,False
-blitz,Poland,18,-0.0267,0.719,20,0.0025,False
-blitz,Germany,41,-0.0115,0.736,20,0.0025,False
-blitz,Russian Federation,28,0.0326,0.8265,20,0.0025,False
-blitz,Australia,24,0.0155,0.9813,20,0.0025,False
-rapid,Netherlands,20,0.2015,0.0587,21,0.00238,False
-rapid,Mexico,20,0.1841,0.1038,21,0.00238,False
-rapid,Indonesia,60,-0.0788,0.1139,21,0.00238,False
-rapid,Argentina,24,0.1589,0.1172,21,0.00238,False
-rapid,Russian Federation,21,0.1162,0.3133,21,0.00238,False
-rapid,Spain,25,-0.0614,0.4169,21,0.00238,False
-rapid,Ukraine,22,-0.0669,0.4283,21,0.00238,False
-rapid,India,208,0.0339,0.5123,21,0.00238,False
-rapid,Italy,45,-0.0232,0.5553,21,0.00238,False
-rapid,"Iran, Islamic Republic of",18,-0.0508,0.5655,21,0.00238,False
-rapid,France,72,-0.0123,0.6167,21,0.00238,False
-rapid,Viet Nam,26,0.0583,0.6208,21,0.00238,False
-rapid,Philippines,28,-0.0172,0.722,21,0.00238,False
-rapid,Türkiye,21,-0.0208,0.737,21,0.00238,False
-rapid,Canada,20,0.0422,0.7902,21,0.00238,False
-rapid,Egypt,31,-0.001,0.8545,21,0.00238,False
-rapid,United Kingdom,46,0.0247,0.88,21,0.00238,False
-rapid,Germany,33,0.0041,0.8982,21,0.00238,False
-rapid,Poland,20,0.0271,0.9017,21,0.00238,False
-rapid,United States,166,0.0115,0.9311,21,0.00238,False
-rapid,Brazil,39,0.0149,0.9945,21,0.00238,False
+blitz,Brazil,50,-0.107,0.0559,20,0.0025,False
+blitz,Mexico,34,0.1579,0.0567,20,0.0025,False
+blitz,Türkiye,55,-0.0693,0.1825,20,0.0025,False
+blitz,Italy,28,0.1108,0.2456,20,0.0025,False
+blitz,Egypt,27,-0.0895,0.2622,20,0.0025,False
+blitz,Switzerland,18,0.1254,0.2733,20,0.0025,False
+blitz,United Kingdom,63,0.0713,0.3028,20,0.0025,False
+blitz,Morocco,15,0.1284,0.3442,20,0.0025,False
+blitz,Spain,31,-0.0431,0.5039,20,0.0025,False
+blitz,United States,245,-0.0032,0.5272,20,0.0025,False
+blitz,France,84,0.0429,0.5597,20,0.0025,False
+blitz,Philippines,49,-0.0221,0.5852,20,0.0025,False
+blitz,Indonesia,74,0.0433,0.5874,20,0.0025,False
+blitz,Colombia,16,-0.0529,0.5886,20,0.0025,False
+blitz,Canada,38,-0.0245,0.6057,20,0.0025,False
+blitz,Poland,18,-0.0267,0.7135,20,0.0025,False
+blitz,India,166,0.0023,0.7266,20,0.0025,False
+blitz,Germany,41,-0.0115,0.7275,20,0.0025,False
+blitz,Russian Federation,28,0.0326,0.8339,20,0.0025,False
+blitz,Australia,24,0.0155,0.9885,20,0.0025,False
+rapid,Netherlands,20,0.2015,0.0583,21,0.00238,False
+rapid,Mexico,20,0.1841,0.1031,21,0.00238,False
+rapid,Indonesia,60,-0.0788,0.1153,21,0.00238,False
+rapid,Argentina,24,0.1589,0.1163,21,0.00238,False
+rapid,Russian Federation,21,0.1162,0.3116,21,0.00238,False
+rapid,Spain,25,-0.0614,0.4191,21,0.00238,False
+rapid,Ukraine,22,-0.0669,0.4304,21,0.00238,False
+rapid,India,208,0.0339,0.5043,21,0.00238,False
+rapid,Italy,45,-0.0232,0.5592,21,0.00238,False
+rapid,"Iran, Islamic Republic of",18,-0.0508,0.5677,21,0.00238,False
+rapid,Viet Nam,26,0.0583,0.6179,21,0.00238,False
+rapid,France,72,-0.0123,0.6216,21,0.00238,False
+rapid,Philippines,28,-0.0172,0.7251,21,0.00238,False
+rapid,Türkiye,21,-0.0208,0.7397,21,0.00238,False
+rapid,Canada,20,0.0422,0.7875,21,0.00238,False
+rapid,Egypt,31,-0.001,0.858,21,0.00238,False
+rapid,United Kingdom,46,0.0247,0.8756,21,0.00238,False
+rapid,Poland,20,0.0271,0.8988,21,0.00238,False
+rapid,Germany,33,0.0041,0.9018,21,0.00238,False
+rapid,United States,166,0.0115,0.9399,21,0.00238,False
+rapid,Brazil,39,0.0149,0.9905,21,0.00238,False
